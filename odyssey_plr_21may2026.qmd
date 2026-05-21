@@ -1,0 +1,55 @@
+---
+title: "LI-COR Odyssey Classic in PyLabRobot"
+author: "Vincent de Boer"
+date: "05-21-2026"
+format:
+  revealjs:
+    slide-number: true
+    chalkboard:
+      buttons: true
+    preview-links: auto
+    footer: "Vincent de Boer — Wageningen University"
+    css: |
+      .reveal h2 { font-size: 0.8em; }
+---
+
+## Odyssey 9120
+
+![](odyssey_expo_png/Screenshot%202026-05-21%20at%2016.33.09.png){fig-align="center" width="85%"}
+
+## Inside are two NIR lasers, raster scan
+
+![](odyssey_expo_png/Screenshot%202026-05-21%20at%2016.32.24.png){fig-align="center" width="85%"}
+
+## Our app, FastAPI on top of the PLR driver
+
+![](odyssey_expo_png/Screenshot%202026-05-21%20at%2016.34.32.png){fig-align="center" width="85%"}
+
+## Western blot with stamped metadata
+
+:::: {.columns}
+::: {.column width="50%"}
+![](odyssey_expo_png/scan2__overlay-png-footer.png){fig-align="center" width="100%"}
+:::
+::: {.column width="50%"}
+![](odyssey_expo_png/Screenshot%202026-05-21%20at%2017.16.56.png){fig-align="center" width="100%"}
+:::
+::::
+
+## PIDinst, every TIFF self-identifies 
+https://b2inst.gwdg.de/records/psf97-zv353
+![](odyssey_expo_png/Screenshot%202026-05-21%20at%2017.10.45.png){fig-align="center" width="70%"}
+
+## Open TechEd project (WUR)
+
+<div style="display:flex; gap:15px; justify-content:center; align-items:center; margin-top:30px;">
+  <img src="odyssey_expo_png/Screenshot%202026-05-21%20at%2017.07.27.png" style="max-height:280px;">
+  <img src="odyssey_expo_png/Screenshot%202026-05-21%20at%2017.07.55.png" style="max-height:280px;">
+  <img src="odyssey_expo_png/Screenshot%202026-05-21%20at%2017.08.16.png" style="max-height:280px;">
+  <img src="odyssey_expo_png/Screenshot%202026-05-21%20at%2017.08.28.png" style="max-height:280px;">
+</div>
+
+<div style="display:flex; justify-content:center; align-items:center; gap:20px; margin-top:30px;">
+  <img src="odyssey_expo_png/Screenshot%202026-05-21%20at%2017.31.59.png" style="max-height:80px;">
+  <a href="https://www.wur.nl" style="font-size:0.7em;">www.wur.nl</a>
+</div>
